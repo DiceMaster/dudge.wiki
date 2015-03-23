@@ -1,5 +1,3 @@
-# Развёртывание Dudge для разработки #
-
 1. Скачать и установить **JDK 7** + **IDE Netbeans**:
 
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
