@@ -14,7 +14,7 @@ http://git-scm.com/downloads
 
 4. При помощи **Git** скачать проект Dudge с репозитория, используя команду:
 
-`git clone https://code.google.com/p/dudge/`
+`git clone https://github.com/DiceMaster/dudge.git`
 
 5. Создать в PostgreSQL новую базу данных - **dudgedb**.
 
